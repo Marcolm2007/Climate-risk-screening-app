@@ -85,3 +85,27 @@ Test and stabilise the WBGT workflow, improve Data Availability, and prepare WBG
 | Units correct | Done |
 | CSV downloads | Done |
 
+## WBGT cropped raster ON test
+
+| Check | Result |
+| ----- | ------ |
+| Raster appears | Done |
+| Legend appears | Done |
+| Cropped raster downloads | Done |
+| Raster opens | Done |
+
+## WBGT value sanity check
+
+| Statistic | Value | Plausible? | Notes |
+| --------- | ----- | ---------- | ----- |
+| Mean | 30.62 | Yes | The mean is completed. |
+| Minimum | 30.01 | Yes | The minimum is completed. |
+| Maximum | 31.51 | Yes | Maximum WBGT is a heat-stress indicator. Higher values indicate greater potential heat exposure and reduced outdoor workability. This layer represents monthly average maximum WBGT, not daily extreme WBGT. |
+
+## WBGT second AOI test
+
+| Check | Result |
+| ----- | ------ |
+| AOI used | Done |
+| Analysis runs | Done |
+| CSV downloads | Done |
