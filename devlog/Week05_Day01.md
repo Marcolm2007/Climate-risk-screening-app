@@ -174,3 +174,14 @@ Final pre-testing readiness check for the friendly technical testing session.
 | Supports included | Done |
 | Summary section included | Done |
 
+## Candidate testing version
+
+Git commit:
+
+Status:
+- Ready for testing
+- Ready with known issues
+- Not ready yet
+
+Notes:
+
